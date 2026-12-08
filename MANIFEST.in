@@ -1,0 +1,1 @@
+recursive-include airplane_mode *.json *.txt *.js *.py

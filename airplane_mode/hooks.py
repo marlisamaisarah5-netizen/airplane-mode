@@ -1,0 +1,6 @@
+app_name = "airplane_mode"
+app_title = "Airplane Mode"
+app_publisher = "Student"
+app_description = "Airplane Mode assignment custom app"
+app_email = "student@example.com"
+app_license = "MIT"

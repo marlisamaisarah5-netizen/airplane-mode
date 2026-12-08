@@ -1,0 +1,9 @@
+{
+  "doctype": "Workspace",
+  "name": "Airplane Mode",
+  "title": "Airplane Mode",
+  "module": "Airplane Mode",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"id\": \"airlines\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Airlines\", \"color\": \"Grey\", \"doc_view\": \"List\", \"label\": \"Airlines\", \"type\": \"DocType\", \"link_to\": \"Airline\"}}, {\"id\": \"passengers\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"All Passengers\", \"color\": \"Grey\", \"doc_view\": \"List\", \"label\": \"All Passengers\", \"type\": \"DocType\", \"link_to\": \"Flight Passenger\"}}, {\"id\": \"airplanes\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"All Airplanes\", \"color\": \"Grey\", \"doc_view\": \"List\", \"label\": \"All Airplanes\", \"type\": \"DocType\", \"link_to\": \"Airplane\"}}]"
+}

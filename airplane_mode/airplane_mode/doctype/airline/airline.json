@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Airline",
+  "module": "Airplane Mode",
+  "custom": 0,
+  "autoname": "field:airline_name",
+  "fields": [
+    {
+      "fieldname": "airline_name",
+      "fieldtype": "Data",
+      "label": "Airline Name",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "founding_year",
+      "fieldtype": "Int",
+      "label": "Founding Year",
+      "non_negative": 1
+    },
+    {
+      "fieldname": "customer_care_number",
+      "fieldtype": "Data",
+      "label": "Customer Care Number",
+      "reqd": 1
+    },
+    {
+      "fieldname": "headquarters",
+      "fieldtype": "Data",
+      "label": "Headquarters",
+      "reqd": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "report": 1,
+      "export": 1,
+      "import": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ],
+  "title_field": "airline_name"
+}
